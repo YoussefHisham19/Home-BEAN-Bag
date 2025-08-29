@@ -1,0 +1,360 @@
+body {
+    font-size: 15pt;
+   
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+#filterBtns{
+    display:flex ;
+    justify-content:center ;
+    align-items :center ;
+    flex-wrap:wrap ;
+    margin-bottom:1rem ; 
+}
+.btn{
+    border:none ;
+    height:3rem;
+    width:5rem ;
+    border-radius:3rem ;
+    margin:0.25rem ;
+  font-family: "Gochi Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+  transition: 0.3s ;
+}
+.active{
+    background: #000000;
+    color:#FFFFFF ;
+    box-shadow: 0 0 1rem hsla(235, 100%, 0%, 0.5 );
+}
+#products{
+    gap:0 ;
+   
+    display:flex ;
+    flex-wrap:wrap ;
+    animation: moveBox 1s ease ;
+    justify-content:space-between ;
+}
+@keyframes moveBox{
+    from{
+        transform:scale(0.8);
+        opacity:0.5 ;
+    }to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+.item{
+background: hsla(34, 80%, 52%, 1);
+     /*  background:linear-gradient(to right, hsla(34, 100%, 39%, 1), transparent );*/
+clip-path: polygon(0 0, 0% 100%, 97% 45%);
+       /* clip-path: polygon(50% 0%, 80% 10%, 100% 35%, 100% 70%, 80% 90%, 50% 100%, 20% 90%, 0% 70%, 0% 35%, 20% 10%);*/
+}
+#item2{
+    background: hsla(34, 80%, 52%, 1);
+    clip-path: polygon(100% 0, 1% 68%, 100% 100%);
+}
+@media(max-width:992px){
+.item,#item2{
+    position:relative ;
+  overflow: visible;
+  width: 23rem ;
+  height: 15rem ;
+} 
+.wrapper img{
+    height:25rem;
+    width:20rem ;
+    object-fit:contain ;
+   position:absolute ;
+  top:0.5rem;
+  left:0;
+  border: none ;
+}
+.wrapper1 img{
+    height:30rem;
+    width:20rem ;
+    object-fit:contain ;
+   position:absolute ;
+   top:1rem;
+  right :1rem ;
+  border: none ;
+}
+.wrapper3 img{
+    height:13rem;
+width:12rem;
+object-fit:cover ;
+position:absolute ;
+   top:30rem;
+  left :4rem ;
+border: none;
+}
+.wrapper4 img{
+    height:13rem;
+width:12rem;
+object-fit:cover ;
+position:absolute ;
+   top:32rem;
+  right :4rem ;
+border: none;
+}
+.wrapper5 img {
+    height:18rem;
+width:15rem;
+object-fit:cover ;
+position:absolute ;
+   top:51rem;
+  left :4rem ;
+border: none;
+}
+.wrapper6 img {
+    height:18rem;
+width:15rem;
+object-fit:cover ;
+position:absolute ;
+   top:53.5rem;
+  right:4rem ;
+border: none;
+}
+.wrapper1 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -9rem ;
+  right : 1rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -9rem ;
+  left : -1rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper4 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -2rem ;
+  right : 3.5rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper3 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -3rem ;
+  left : 3rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper5 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -5rem ;
+  right : 1.5rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+/*
+
+.wrapper6 img{
+    position: absolute ; /* الصورة فوق الخلفية */
+/* top: -3rem ;
+  right : 0 ;
+  z-index: 2; /* دايمًا فوق */
+
+/*}
+
+/*.wrapper7 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ /*top: -7rem ;
+  left : 1.5rem ;
+  z-index: 2; /* دايمًا فوق */
+/*}
+/*.wrapper7 img{
+    height:16rem ;
+    width:17rem ;
+}
+/*.wrapper8 img{
+    position: absolute; /* الصورة فوق الخلفية */
+/* top: -6rem ;
+  left : 3rem ;
+  z-index: 2; /* دايمًا فوق */
+/*}
+/*.wrapper8 img{
+    height: 16rem ;
+    width: 17rem ;*/
+/*}*/
+.wrapper6, .wrapper7, .wrapper8 {
+  position: relative;
+  width: 20rem;       /* عرض ثابت لكل wrapper */
+  height: 35rem;      /* ارتفاع يغطي الصورة بالكامل */
+  margin: 1rem;
+    /* يمنع الصور من الخروج */
+}
+.wrapper6 img {
+    position: absolute; /* يخلي الصورة تتبع التدفق */
+  top: -2.5rem  ;
+  left: 0;
+  width: 16rem ;       /* تغطي عرض الـ wrapper */
+  height: 16rem  ;      /* تغطي ارتفاع الـ wrapper */
+  object-fit: cover; /* يحافظ على النسب والتعبئة */
+  z-index: 1;
+}
+
+.wrapper7 img,
+.wrapper8 img {
+  position: absolute; /* يخلي الصورة تتبع التدفق */
+  top: -9rem  ;
+  left: 0;
+  width: 100%;       /* تغطي عرض الـ wrapper */
+  height: 100%;      /* تغطي ارتفاع الـ wrapper */
+  object-fit: cover; /* يحافظ على النسب والتعبئة */
+  z-index: 1;
+}
+}
+@media (max-width:600px ) {
+    .item,#item2 {
+        margin-top:2.5rem ;
+  overflow: visible;
+  width: 22rem ;
+  height: 10rem ;
+} 
+.wrapper img{
+    height:20rem;
+    width:20rem ;
+    
+    object-fit:contain ;
+   position:absolute;
+   top:6rem;
+   left:0;
+  border: none ;
+}
+.wrapper1 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -10rem ;
+  right : 0 ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -7rem ;
+  left : -1rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper4 img{
+    height:13rem;
+width:12rem;
+object-fit:cover ;
+position:absolute;
+top:75rem;
+right :5rem;
+border: none;
+}
+.wrapper5 img{
+    height:16rem;
+width:13rem;
+object-fit:cover;
+position:absolute;
+top:94.5rem;
+right :5rem;
+border: none;
+}
+.wrapper6 img {
+    height:18rem;
+width:15rem;
+object-fit:cover;
+/*position:absolute;
+top:115rem;
+right :5rem;*/
+z-index:1 ;
+border: none;
+}
+.wrapper4 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -3rem ;
+  right : 3rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper3{
+   margin-top:3rem ; 
+}
+.wrapper3 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -4rem ;
+  right : 1rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper6 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -5rem ;
+  right : 1.5rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper5 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -5rem ;
+  right : 1.5rem ;
+  z-index: 2; /* دايمًا فوق */
+
+}
+.wrapper7 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -13rem ;
+  left : 1.5rem ;
+  z-index: 2; /* دايمًا فوق */
+}
+.wrapper8 img{
+    position: absolute; /* الصورة فوق الخلفية */
+ top: -12rem ;
+  right : 1.5rem ;
+  z-index: 2; /* دايمًا فوق */
+}
+.wrapper7 img{
+    height:30rem ;
+    width:15rem ;
+    object-fit: contain ;
+}
+.wrapper8 img{
+    height:30rem ;
+    width: 15rem ;
+    object-fit: contain ;
+}
+}
+
+.product {
+  transition: 0.3s ease;
+}
+.product.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  position: absolute; /* يخليهم مش موجودين فعليًا في التدفق */
+}
+.product {
+  position: relative;   /* أساس الترتيب */
+  display: inline-block; /* كل منتج يبقى بلوك مستقل */
+  transition: opacity 0.3s ease;
+}
+
+.product .item {
+  position: relative; /* الخلفية */
+  z-index: 1;
+}
+
+
+.product.hidden {
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+}
+.design3 img{
+   
+   right:0;
+   top: 20rem ;
+}
+.wrapper6 .text{
+    text-align:left ;
+    margin-top:1rem ;
+}
